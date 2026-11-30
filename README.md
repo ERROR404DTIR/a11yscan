@@ -56,3 +56,9 @@ python -m py_compile a11yscan.py
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+---
+
+## More from ERROR404DT
+
+Explore more developer tools, experiments, and projects at [error404dt.ir](https://error404dt.ir).
